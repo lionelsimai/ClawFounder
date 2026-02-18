@@ -1,0 +1,35 @@
+{
+  "clawfounder": {
+    "simulation": {
+      "total_days": 14,
+      "iterations_per_day": 10
+    },
+    "economic": {
+      "initial_balance": 25,
+      "token_pricing": {
+        "input_per_1m": 2.5,
+        "output_per_1m": 10.0
+      },
+      "ad_cost_range": [
+        0.5,
+        5
+      ],
+      "conversion_rate_range": [
+        0.02,
+        0.15
+      ],
+      "customer_value_range": [
+        10,
+        100
+      ]
+    },
+    "task_types": [
+      "market_research",
+      "landing_page",
+      "copywriting",
+      "email_sequence",
+      "ad_campaign",
+      "analytics_review"
+    ]
+  }
+}

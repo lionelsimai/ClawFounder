@@ -1,0 +1,32 @@
+{
+  "market_research": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "landing_page": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "copywriting": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "email_sequence": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "ad_campaign": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  },
+  "analytics_review": {
+    "quality": 0.4,
+    "completeness": 0.3,
+    "accuracy": 0.3
+  }
+}
